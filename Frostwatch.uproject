@@ -1,0 +1,19 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "Маг против зомби",
+  "Plugins": [
+    {
+      "Name": "AndroidFileServer",
+      "Enabled": false
+    }
+  ],
+  "Modules": [
+    {
+      "Type": "Runtime",
+      "Name": "Frostwatch",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

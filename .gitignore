@@ -1,0 +1,13 @@
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/.vs/
+/.idea/
+*.sln
+*.vcxproj*
+*.opensdf
+*.suo
+*.user
+*.pdb
